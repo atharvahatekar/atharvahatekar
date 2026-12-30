@@ -3,32 +3,44 @@
 </a>
 
 <p align="center">
-  <a href="https://atharvahatekar.github.io"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/atharvahatekar"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="mailto:atharva.hatekar@outlook.com"><b>Email</b></a> &nbsp;·&nbsp;
-  <a href="https://atharvahatekar.github.io/cv.html"><b>CV</b></a>
+  <a href="https://atharvahatekar.github.io"><img src="assets/btn-portfolio.svg" alt="Portfolio" width="118"></a>
+  <a href="https://linkedin.com/in/atharvahatekar"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="112"></a>
+  <a href="mailto:atharva.hatekar@outlook.com"><img src="assets/btn-email.svg" alt="Email" width="90"></a>
+  <a href="https://atharvahatekar.github.io/cv.html"><img src="assets/btn-cv.svg" alt="CV" width="70"></a>
 </p>
 
 **Did the change work, and what will happen next?** I answer both questions with experiments, forecasts and machine learning. I started as a data analyst in hospitality pricing in India and moved into data science at Metso, an industrial technology company in Germany.
 
 M.Sc. Artificial Intelligence, thesis graded 1.0. Based in Cottbus and **open to Data Scientist roles across Germany**.
 
-## Results
+## Featured: GridOdds
 
-<table>
-<tr>
-<td align="center" width="33%"><h3>+4.5% RevPAR</h3>12-week randomized pricing test across 200+ properties</td>
-<td align="center" width="33%"><h3>22% → 16% MAPE</h3>XGBoost demand forecasts against the old baseline</td>
-<td align="center" width="33%"><h3>+8% revenue</h3>from campaigns at the same spend, after causal ROI analysis</td>
-</tr>
-<tr>
-<td align="center"><h3>17 of 17</h3>confirmed plant failures caught that fixed thresholds had missed</td>
-<td align="center"><h3>−23% false alarms</h3>with no confirmed event missed</td>
-<td align="center"><h3>12 hours a week</h3>of root-cause analysis saved with a Grafana dashboard</td>
-</tr>
-</table>
+<a href="https://gridodds.streamlit.app"><img src="assets/gridodds.svg" alt="Chart of GridOdds forecasts for Texas electricity demand with 90% ranges and actual demand" width="100%"></a>
 
-## Selected projects
+### [Day-ahead electricity demand forecasts that say how sure they are](https://gridodds.streamlit.app)
+
+A hierarchical Bayesian model in PyMC forecasts next-day demand for 7 US grid regions. GitHub Actions refits it daily and logs each forecast publicly before the day begins. The app turns the uncertainty into a decision: how much power to schedule.
+
+- **2.9% average error** over a 365-day backtest, against 7.5% for repeating last week
+- **6% lower forecast loss** than LightGBM
+- **89% of outcomes** inside the 90% ranges
+
+`PyMC` `Hierarchical Bayes` `LightGBM` `Streamlit` `GitHub Actions`
+
+<a href="https://gridodds.streamlit.app"><img src="assets/btn-live.svg" alt="Open live app" width="150"></a> <a href="https://github.com/atharvahatekar/gridodds"><img src="assets/btn-code.svg" alt="View code" width="104"></a>
+
+## Results at work
+
+<p align="center">
+  <img src="assets/result-revpar.svg" alt="+4.5% RevPAR: 12-week randomized pricing test across 200+ properties" width="216">
+  <img src="assets/result-mape.svg" alt="22% to 16% MAPE: XGBoost demand forecasts against the old baseline" width="216">
+  <img src="assets/result-revenue.svg" alt="+8% revenue from campaigns at the same spend, after causal ROI analysis" width="216">
+  <img src="assets/result-failures.svg" alt="17 of 17 confirmed plant failures caught that fixed thresholds had missed" width="216">
+  <img src="assets/result-alarms.svg" alt="23% fewer false alarms with no confirmed event missed" width="216">
+  <img src="assets/result-hours.svg" alt="12 hours a week of root-cause analysis saved with a Grafana dashboard" width="216">
+</p>
+
+## More projects
 
 <table>
 <tr>
@@ -62,6 +74,8 @@ Sends each log to the cheapest method that can handle it. 99% accuracy on 2,400+
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://github.com/atharvahatekar/Customer-Churn-Prediction-ML_Prod"><img src="assets/cover-churn.svg" alt="Churn pipeline: validate, track, ship and monitor" width="100%"></a>
+
 ### [Customer Churn MLOps](https://github.com/atharvahatekar/Customer-Churn-Prediction-ML_Prod)
 
 XGBoost churn model on AWS, from data validation and experiment tracking to CI/CD, a containerised API and CloudWatch monitoring.
@@ -70,6 +84,8 @@ XGBoost churn model on AWS, from data validation and experiment tracking to CI/C
 
 </td>
 <td width="50%" valign="top">
+
+<a href="https://github.com/atharvahatekar/Medical-SLM"><img src="assets/cover-slm.svg" alt="60M-parameter model trained on 60% general and 40% medical text, 6.2 points better on PubMedQA than medical-only training" width="100%"></a>
 
 ### [Medical SLM](https://github.com/atharvahatekar/Medical-SLM)
 
@@ -85,11 +101,13 @@ More: [DeepSeek V3 from scratch](https://github.com/atharvahatekar/DeepSeek-From
 
 ## Toolkit
 
-- **Experimentation:** A/B and switchback tests, power analysis, bootstrap CIs, difference-in-differences, propensity matching
-- **Machine learning:** XGBoost, scikit-learn, PyTorch, LSTM, Prophet, anomaly detection, time series forecasting
-- **Data:** Python, SQL, Pandas, NumPy, PostgreSQL, FastAPI, gRPC
-- **MLOps and cloud:** Docker, MLflow, GitHub Actions, Kubernetes, Azure ML, AWS SageMaker
-- **BI and GenAI:** Power BI, Grafana, Streamlit, LangGraph, RAG, Hugging Face, LoRA
+| Area | Tools and methods |
+|:--|:--|
+| **Experimentation** | `A/B and switchback tests` `power analysis` `bootstrap CIs` `difference-in-differences` `propensity matching` |
+| **Machine learning** | `Bayesian modelling` `PyMC` `XGBoost` `scikit-learn` `PyTorch` `LSTM` `Prophet` `anomaly detection` `time series forecasting` |
+| **Data** | `Python` `SQL` `Pandas` `NumPy` `PostgreSQL` `FastAPI` `gRPC` |
+| **MLOps and cloud** | `Docker` `MLflow` `GitHub Actions` `Kubernetes` `Azure ML` `AWS SageMaker` |
+| **BI and GenAI** | `Power BI` `Grafana` `Streamlit` `LangGraph` `RAG` `Hugging Face` `LoRA` |
 
 ## Experience
 
