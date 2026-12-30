@@ -126,7 +126,14 @@ Ran pricing experiments, demand forecasting, campaign ROI analysis and Power BI 
 ## Education
 
 **M.Sc. Artificial Intelligence**, BTU Cottbus-Senftenberg · 2023 – 2026 · Grade 1.7, thesis 1.0<br>
+Thesis Title:Unsupervised anomaly detection on non-stationary industrial multivariate time-series.<br>
+
 **B.Tech. Computer Science and Engineering**, Lovely Professional University · 2017 – 2021 · Grade 2.0
 
-Publication: [Passenger Security Using Facial Emotion Recognition System](https://doi.org/10.13140/RG.2.2.31418.86726) · GATE: top 1.76% nationwide<br>
+## Misc
+
+Publication: [Passenger Security Using Facial Emotion Recognition System](https://doi.org/10.13140/RG.2.2.31418.86726)<br>
+
+Achievement: All India Rank 2,757 of 157,000+ candidates in GATE — top 1.76% (98.24th percentile) nationwide.<br>
+
 Languages: English C1 · German A2 · Hindi and Marathi native
